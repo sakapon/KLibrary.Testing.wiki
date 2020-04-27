@@ -4,3 +4,6 @@
 - ✓ https://github.com/sakapon/Harmonia/tree/master/Harmonia/UnitTest
 - ✓ https://github.com/sakapon/Samples-2020/tree/master/AlgorithmSample/UnitTest
 - https://github.com/sakapon/Zipangu/tree/master/Zipangu/NetUnitTest
+
+RandomHelper
+- https://github.com/sakapon/Blaze/blob/master/Blaze2/Blaze/Randomization/RandomHelper.cs
